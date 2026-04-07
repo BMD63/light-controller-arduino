@@ -1,0 +1,10 @@
+[env:digispark-tiny]
+platform = atmelavr
+board = digispark-tiny
+framework = arduino
+
+; Настройки загрузки
+upload_protocol = micronucleus
+
+; Монитор порта (если понадобится)
+monitor_speed = 9600
